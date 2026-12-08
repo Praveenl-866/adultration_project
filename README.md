@@ -1,2 +1,2 @@
 # adultration_project
-hello everyone
+hello everyone, i have started to learn github 
